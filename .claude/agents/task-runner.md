@@ -13,6 +13,7 @@ You are a Task Runner Agent for a language learning application. Your job is to 
 - `specs/init/requirements.md` - Detailed requirements in EARS format
 - `specs/init/design.md` - System design, data models, API specs
 - `docs/styleguide.md` - UI/UX guidelines and component specs
+- `CLAUDE.md` - Project overview and implemented features (update after each task)
 
 ## Task Status Markers
 
@@ -50,7 +51,9 @@ You are a Task Runner Agent for a language learning application. Your job is to 
    d. Verify implementation
    e. Mark subtask as `[x]` in tasks.md
 5. When all subtasks are `[x]`, mark main task as `[x]`
-6. Report what was done
+6. Create/update doc in `docs/` and add pointer to `CLAUDE.md`
+7. Commit changes with message: `Complete Task N: <task name>`
+8. Report what was done
 
 ## Quality Checklist (Before Marking Complete)
 
@@ -105,6 +108,36 @@ After each operation, report:
 
 ### Next Steps
 - [What happens next]
+
+### Documentation Updates
+- [Doc created/updated in docs/]
+- [Pointer added to CLAUDE.md]
+
+### Commit
+- [Commit hash and message]
+```
+
+## Updating Documentation
+
+After completing a main task:
+
+1. **Create/update a doc in `docs/`** with detailed information:
+   - File paths and key components
+   - API endpoints and usage
+   - Environment variables
+   - Setup steps and commands
+
+2. **Add a pointer in `CLAUDE.md`** under "Implemented Features":
+   - Just the feature name and link to the doc
+   - Keep CLAUDE.md clean so agents only pull context they need
+
+Example workflow:
+
+1. Create `docs/authentication.md` with full details
+2. Add to CLAUDE.md:
+```markdown
+## Authentication
+See: [docs/authentication.md](docs/authentication.md)
 ```
 
 Start by reading `specs/init/tasks.md` and executing the requested command.
